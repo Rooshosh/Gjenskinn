@@ -35,7 +35,7 @@ Here are some examples of the visual artworks you can create:
 ![Normal FlowField](Image%20Showcase/Website/Normal-FlowField-White-2-scaled.jpeg.webp)
 *White particles in flowfield mode*
 
-For more visual examples, visit the [project showcase website](https://roosh.no/particle-system/).
+More examples are in [Image Showcase](Image%20Showcase/Website).
 
 ## Keyboard Controls
 
