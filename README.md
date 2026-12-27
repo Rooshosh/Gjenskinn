@@ -145,4 +145,4 @@ This project is open source and available under the MIT License.
 
 ## Credits
 
-Created by Henrik Reusch. Visit the [project showcase](https://roosh.no/particle-system/) to see more examples of the visual possibilities this system offers.
+Created by Henrik Reusch.
